@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Pasien Online - Klinik Sehat UNS</title>
+    <!-- Hubungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistem Pendaftaran Pasien Online</h1>
+        <p><strong>Klinik Sehat UNS</strong> – Mudah, Cepat, dan Terpercaya</p>
+
+        <!-- Formulir Pendaftaran -->
+        <h2>Formulir Pendaftaran</h2>
+        <form id="formDaftar">
+            <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+            </div>
+            <div class="form-group">
+                <label for="telepon">Nomor Telepon</label>
+                <input type="tel" id="telepon" placeholder="08xxxxxxxxxx" required>
+            </div>
+            <div class="form-group">
+                <label for="tanggal">Tanggal Periksa</label>
+                <input type="date" id="tanggal" required>
+            </div>
+            <div class="form-group">
+                <label for="poli">Pilih Poli</label>
+                <select id="poli" required>
+                    <option value="">-- Pilih Poli --</option>
+                    <option value="Umum">Poli Umum</option>
+                    <option value="Gigi">Poli Gigi</option>
+                    <option value="Anak">Poli Anak</option>
+                    <option value="Mata">Poli Mata</option>
+                </select>
+            </div>
+            <button type="submit" id="btnDaftar">Daftar Sekarang</button>
+        </form>
+
+        <!-- Tabel Jadwal Dokter -->
+        <h2>Jadwal Dokter</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Poli</th>
+                    <th>Dokter</th>
+                    <th>Hari</th>
+                    <th>Jam</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Poli Umum</td>
+                    <td>dr. Andika</td>
+                    <td>Senin - Rabu</td>
+                    <td>08.00 - 12.00</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Poli Gigi</td>
+                    <td>drg. Sari</td>
+                    <td>Selasa - Kamis</td>
+                    <td>09.00 - 13.00</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Poli Anak</td>
+                    <td>dr. Budi</td>
+                    <td>Senin - Jumat</td>
+                    <td>10.00 - 14.00</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Poli Mata</td>
+                    <td>dr. Dewi</td>
+                    <td>Rabu - Jumat</td>
+                    <td>08.30 - 11.30</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Tombol lihat jadwal lengkap -->
+        <button class="btn-jadwal" id="lihatJadwal">Lihat Jadwal Lengkap</button>
+
+        <!-- Daftar Poli -->
+        <div class="daftar-poli">
+            <h3>Layanan Poli Klinik</h3>
+            <ul>
+                <li>Poli Umum</li>
+                <li>Poli Gigi</li>
+                <li>Poli Anak</li>
+                <li>Poli Mata</li>
+                <li>Poli Kandungan</li>
+                <li>Poli Syaraf</li>
+            </ul>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2026 Klinik Sehat UNS – All rights reserved.</p>
+            <p>Jl. Ir. Sutami No.36, Kentingan, Surakarta</p>
+        </div>
+    </div>
+
+    <!-- Hubungkan ke file JavaScript eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
